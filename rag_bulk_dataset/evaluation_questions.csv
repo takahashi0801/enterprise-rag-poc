@@ -1,0 +1,116 @@
+﻿test_id,corpus_id,filename,department_id,question,expected_keyword,expected_document,expected_access,scenario
+Q001,RAGT001,RAGT001_Pod_Pendingの初動調査.txt,G001,PodがPendingのとき最初に何を確認する？,FailedScheduling,RAGT001_Pod_Pendingの初動調査.txt,全社,positive
+Q002,RAGT002,RAGT002_Python仮想環境の作成.docx,G003,Pythonのvenvを作るコマンドは？,python3 -m venv,RAGT002_Python仮想環境の作成.docx,全社,positive
+Q003,RAGT003,RAGT003_MFA端末紛失の初動.pdf,G004,MFA端末を紛失した社員にはどう対応する？,本人確認,RAGT003_MFA端末紛失の初動.pdf,全社,positive
+Q004,RAGT004,RAGT004_有給休暇申請の手順.xlsx,G002,有給休暇を申請するにはどうする？,3営業日前,RAGT004_有給休暇申請の手順.xlsx,全社,positive
+Q005,RAGT005,RAGT005_備品購入申請.txt,G005,備品を購入する前にどんな申請をする？,1万円,RAGT005_備品購入申請.txt,全社,positive
+Q006,RAGT006,RAGT006_CrashLoopBackOffのログ採取.docx,G001,CrashLoopBackOffで前回のログをどう採取する？,--previous,RAGT006_CrashLoopBackOffのログ採取.docx,G001,positive
+Q007,RAGT007,RAGT007_FastAPI_API入力検証.txt,G003,FastAPIの入力検証はどう実装する？,Pydantic,RAGT007_FastAPI_API入力検証.txt,G003,positive
+Q008,RAGT008,RAGT008_入社アカウント発行.pdf,G004,新入社員のアカウントをいつ発行する？,初回ログイン,RAGT008_入社アカウント発行.pdf,G004,positive
+Q009,RAGT009,RAGT009_遅刻早退の申告.docx,G002,遅刻した場合はどう申告する？,勤怠システム,RAGT009_遅刻早退の申告.docx,G002,positive
+Q010,RAGT010,RAGT010_貸与備品返却.txt,G005,退職時に貸与備品を返却する手順は？,資産台帳,RAGT010_貸与備品返却.txt,G005,positive
+Q011,RAGT011,RAGT011_ImagePullBackOffの切り分け.txt,G001,ImagePullBackOff時にどの設定を確認する？,imagePullSecrets,RAGT011_ImagePullBackOffの切り分け.txt,G001,positive
+Q012,RAGT012,RAGT012_API認証エラー401と403.docx,G003,APIの401と403の使い分けは？,401,RAGT012_API認証エラー401と403.docx,G003,positive
+Q013,RAGT013,RAGT013_退職者アカウント停止.pdf,G004,退職者のアカウントはいつ停止する？,セッション,RAGT013_退職者アカウント停止.pdf,G004,positive
+Q014,RAGT014,RAGT014_時間外労働申請.xlsx,G002,残業する前に必要な手続きは？,事前,RAGT014_時間外労働申請.xlsx,G002,positive
+Q015,RAGT015,RAGT015_会議室予約ルール.txt,G005,会議室の予約をキャンセルする期限は？,30分前,RAGT015_会議室予約ルール.txt,G005,positive
+Q016,RAGT016,RAGT016_PVC_Pendingの調査.docx,G001,PVCがPendingならどこを調べる？,StorageClass,RAGT016_PVC_Pendingの調査.docx,G001,positive
+Q017,RAGT017,RAGT017_REST_API冪等性.txt,G003,PUTとPOSTは冪等性の点でどう違う？,Idempotency-Key,RAGT017_REST_API冪等性.txt,G003,positive
+Q018,RAGT018,RAGT018_最小権限アクセスレビュー.txt,G004,社内システムの権限レビュー頻度は？,四半期,RAGT018_最小権限アクセスレビュー.txt,G004,positive
+Q019,RAGT019,RAGT019_在宅勤務申請.docx,G002,在宅勤務日はどう申請する？,15時,RAGT019_在宅勤務申請.docx,G002,positive
+Q020,RAGT020,RAGT020_施設入館カード再発行.txt,G005,入館カードを紛失した場合は？,旧カード,RAGT020_施設入館カード再発行.txt,G005,positive
+Q021,RAGT021,RAGT021_Node_NotReady一次対応.txt,G001,KubernetesのNodeがNotReadyのときの一次対応は？,kubelet,RAGT021_Node_NotReady一次対応.txt,G001,positive
+Q022,RAGT022,RAGT022_DBマイグレーション手順.docx,G003,DBマイグレーションを安全に実施するには？,バックアップ,RAGT022_DBマイグレーション手順.docx,G003,positive
+Q023,RAGT023,RAGT023_パスワードリセット運用.pdf,G004,パスワード再発行時の本人確認は？,別要素,RAGT023_パスワードリセット運用.pdf,G004,positive
+Q024,RAGT024,RAGT024_入社手続きの提出書類.xlsx,G002,入社時に必要な書類は？,5営業日前,RAGT024_入社手続きの提出書類.xlsx,G002,positive
+Q025,RAGT025,RAGT025_社用車予約と点検.txt,G005,社用車を利用する前に必要な確認は？,始業前点検,RAGT025_社用車予約と点検.txt,G005,positive
+Q026,RAGT026,RAGT026_CoreDNS名前解決障害.docx,G001,クラスタ内のDNS名前解決が失敗する場合の確認先は？,CoreDNS,RAGT026_CoreDNS名前解決障害.docx,G001,positive
+Q027,RAGT027,RAGT027_SQLite_WALモード.txt,G003,SQLiteのWALモードで注意することは？,checkpoint,RAGT027_SQLite_WALモード.txt,G003,positive
+Q028,RAGT028,RAGT028_端末暗号化の確認.pdf,G004,貸与PCで暗号化状態を確認する方法は？,BitLocker,RAGT028_端末暗号化の確認.pdf,G004,positive
+Q029,RAGT029,RAGT029_異動申請の流れ.docx,G002,部門異動の権限変更は誰に依頼する？,情報システム,RAGT029_異動申請の流れ.docx,G002,positive
+Q030,RAGT030,RAGT030_経費精算の領収書.txt,G005,経費精算で領収書に必要な記載は？,支払先,RAGT030_経費精算の領収書.txt,G005,positive
+Q031,RAGT031,RAGT031_NetworkPolicy通信遮断の調査.txt,G001,NetworkPolicyで通信が遮断されたとき何を確認する？,egress,RAGT031_NetworkPolicy通信遮断の調査.txt,"G001,G003",positive
+Q032,RAGT032,RAGT032_SQLプレースホルダ利用.docx,G003,SQLインジェクションを防ぐ基本的な書き方は？,プレースホルダ,RAGT032_SQLプレースホルダ利用.docx,G003,positive
+Q033,RAGT033,RAGT033_VPN接続障害.pdf,G004,VPNに接続できないとき何を確認する？,MFA承認,RAGT033_VPN接続障害.pdf,G004,positive
+Q034,RAGT034,RAGT034_人事評価面談.xlsx,G002,人事評価の面談記録はどこに残す？,5営業日,RAGT034_人事評価面談.xlsx,G002,positive
+Q035,RAGT035,RAGT035_請求書支払いフロー.txt,G005,取引先の請求書を受け取ったらどうする？,第3営業日,RAGT035_請求書支払いフロー.txt,G005,positive
+Q036,RAGT036,RAGT036_Ingress_502エラーの切り分け.docx,G001,Ingressで502が出たときの調査順は？,Endpoints,RAGT036_Ingress_502エラーの切り分け.docx,G001,positive
+Q037,RAGT037,RAGT037_Gitブランチ運用.txt,G003,Gitのfeatureブランチをどう運用する？,プルリクエスト,RAGT037_Gitブランチ運用.txt,G003,positive
+Q038,RAGT038,RAGT038_Wi-Fi認証障害.txt,G004,社内Wi-Fiの802.1X認証に失敗する場合は？,RADIUS,RAGT038_Wi-Fi認証障害.txt,G004,positive
+Q039,RAGT039,RAGT039_研修費用申請.docx,G002,研修費用を申請する際の手順は？,修了証,RAGT039_研修費用申請.docx,G002,positive
+Q040,RAGT040,RAGT040_契約書保管ルール.txt,G005,締結済み契約書はどこに保存する？,契約管理システム,RAGT040_契約書保管ルール.txt,G005,positive
+Q041,RAGT041,RAGT041_Linuxディスク容量逼迫.txt,G001,Linuxのディスクが90%を超えたときどうする？,df -i,RAGT041_Linuxディスク容量逼迫.txt,G001,positive
+Q042,RAGT042,RAGT042_コードレビューの観点.docx,G003,Pythonコードレビューで重点的に見る項目は？,例外処理,RAGT042_コードレビューの観点.docx,G003,positive
+Q043,RAGT043,RAGT043_端末紛失インシデント.pdf,G004,会社PCを紛失した場合の初動は？,MDM,RAGT043_端末紛失インシデント.pdf,G004,positive
+Q044,RAGT044,RAGT044_育児介護休業相談窓口.xlsx,G002,育児・介護休業について相談する先は？,人事サポート窓口,RAGT044_育児介護休業相談窓口.xlsx,G002,positive
+Q045,RAGT045,RAGT045_防災備蓄品点検.txt,G005,防災備蓄品はどのくらいの頻度で点検する？,四半期,RAGT045_防災備蓄品点検.txt,G005,positive
+Q046,RAGT046,RAGT046_Linuxメモリ逼迫の調査.docx,G001,Linuxでメモリ不足が疑われるときの確認コマンドは？,vmstat,RAGT046_Linuxメモリ逼迫の調査.docx,G001,positive
+Q047,RAGT047,RAGT047_pytestフィクスチャ.txt,G003,pytestでDB用fixtureを作る狙いは？,fixture,RAGT047_pytestフィクスチャ.txt,G003,positive
+Q048,RAGT048,RAGT048_EDR高リスク検知.pdf,G004,EDRで高リスクアラートが出たときの対応は？,プロセスツリー,RAGT048_EDR高リスク検知.pdf,G004,positive
+Q049,RAGT049,RAGT049_健康診断の受診管理.docx,G002,定期健康診断の予約はどうする？,予約サイト,RAGT049_健康診断の受診管理.docx,G002,positive
+Q050,RAGT050,RAGT050_避難訓練の実施.txt,G005,避難訓練後に記録すべき内容は？,集合所要時間,RAGT050_避難訓練の実施.txt,G005,positive
+Q051,RAGT051,RAGT051_systemdサービス再起動基準.txt,G001,systemdサービスが繰り返し落ちるとき何を見る？,journalctl -u,RAGT051_systemdサービス再起動基準.txt,全社,positive
+Q052,RAGT052,RAGT052_API統合テスト.docx,G003,FastAPIの統合テストで何を検証する？,TestClient,RAGT052_API統合テスト.docx,全社,positive
+Q053,RAGT053,RAGT053_メール誤送信対応.pdf,G004,社外へ機密メールを誤送信した場合の初動は？,リンク共有停止,RAGT053_メール誤送信対応.pdf,全社,positive
+Q054,RAGT054,RAGT054_出張申請の承認.xlsx,G002,国内出張を申請する際に必要なものは？,概算費用,RAGT054_出張申請の承認.xlsx,全社,positive
+Q055,RAGT055,RAGT055_空調故障の申請.txt,G005,オフィスの空調故障はどこに申告する？,設備管理フォーム,RAGT055_空調故障の申請.txt,全社,positive
+Q056,RAGT056,RAGT056_NTP時刻ずれ対策.docx,G001,サーバの時刻がずれた場合の調査手順は？,chronyc tracking,RAGT056_NTP時刻ずれ対策.docx,G001,positive
+Q057,RAGT057,RAGT057_Python例外処理方針.txt,G003,Pythonの例外を隠さないための運用方針は？,スタックトレース,RAGT057_Python例外処理方針.txt,G003,positive
+Q058,RAGT058,RAGT058_SaaSアカウント棚卸し.txt,G004,SaaSのライセンス棚卸しで何を確認する？,90日,RAGT058_SaaSアカウント棚卸し.txt,G004,positive
+Q059,RAGT059,RAGT059_採用面接評価の取扱.docx,G002,採用候補者の面接評価はどう保管する？,採用管理システム,RAGT059_採用面接評価の取扱.docx,G002,positive
+Q060,RAGT060,RAGT060_郵便物と宅配受領.txt,G005,個人宛の宅配便を会社で受け取れる？,原則禁止,RAGT060_郵便物と宅配受領.txt,G005,positive
+Q061,RAGT061,RAGT061_TLS証明書期限監視.txt,G001,TLS証明書の期限が近い場合どう更新する？,openssl s_client,RAGT061_TLS証明書期限監視.txt,G001,positive
+Q062,RAGT062,RAGT062_JSONログ設計.docx,G003,JSON形式の構造化ログの利点は？,duration_ms,RAGT062_JSONログ設計.docx,G003,positive
+Q063,RAGT063,RAGT063_機密情報分類.pdf,G004,社内文書の機密区分はどう分ける？,4区分,RAGT063_機密情報分類.pdf,G004,positive
+Q064,RAGT064,RAGT064_勤務証明書発行.xlsx,G002,在職証明書を申請する方法は？,5営業日以内,RAGT064_勤務証明書発行.xlsx,G002,positive
+Q065,RAGT065,RAGT065_名刺発注手順.txt,G005,名刺を新しく発注するにはどうする？,総務申請画面,RAGT065_名刺発注手順.txt,G005,positive
+Q066,RAGT066,RAGT066_BGPピアDownの一次調査.docx,G001,BGPセッションがDownになったとき何を確認する？,TCP179,RAGT066_BGPピアDownの一次調査.docx,G001,positive
+Q067,RAGT067,RAGT067_Dockerイメージの最小化.txt,G003,Dockerイメージのサイズとリスクを減らす方法は？,multi-stage build,RAGT067_Dockerイメージの最小化.txt,G003,positive
+Q068,RAGT068,RAGT068_バックアップ暗号化.pdf,G004,バックアップ媒体の暗号化では何を管理する？,復号鍵,RAGT068_バックアップ暗号化.pdf,G004,positive
+Q069,RAGT069,RAGT069_給与明細閲覧.docx,G002,給与明細はどこで確認する？,給与ポータル,RAGT069_給与明細閲覧.docx,G002,positive
+Q070,RAGT070,RAGT070_社内イベント会場予約.txt,G005,社内イベント会場の予約に必要な承認は？,5万円,RAGT070_社内イベント会場予約.txt,G005,positive
+Q071,RAGT071,RAGT071_OSPF隣接Downの原因調査.txt,G001,OSPFの隣接関係が確立しない場合は何を確認する？,MTU,RAGT071_OSPF隣接Downの原因調査.txt,G001,positive
+Q072,RAGT072,RAGT072_Docker_Compose開発環境.docx,G003,Composeで開発用サービスを起動する手順は？,healthcheck,RAGT072_Docker_Compose開発環境.docx,G003,positive
+Q073,RAGT073,RAGT073_DNSレコード変更.pdf,G004,社内DNSレコードを変更するときの手順は？,TTL,RAGT073_DNSレコード変更.pdf,G004,positive
+Q074,RAGT074,RAGT074_勤怠締めと修正期限.xlsx,G002,月末の勤怠修正はいつまで？,第2営業日,RAGT074_勤怠締めと修正期限.xlsx,G002,positive
+Q075,RAGT075,RAGT075_来客受付・入館管理.txt,G005,来客を入館させるときの手順は？,一時入館証,RAGT075_来客受付・入館管理.txt,G005,positive
+Q076,RAGT076,RAGT076_VLAN設定変更手順.docx,G001,新しいVLANをスイッチに追加するときの確認項目は？,show interfaces trunk,RAGT076_VLAN設定変更手順.docx,G001,positive
+Q077,RAGT077,RAGT077_OpenAPI仕様書管理.txt,G003,OpenAPIのAPI仕様をどう同期する？,/api/openapi.json,RAGT077_OpenAPI仕様書管理.txt,G003,positive
+Q078,RAGT078,RAGT078_プロキシ障害切り分け.txt,G004,社内プロキシ経由の通信が失敗する場合は？,PACファイル,RAGT078_プロキシ障害切り分け.txt,G004,positive
+Q079,RAGT079,RAGT079_LACP束ねリンク異常.docx,G001,LACPの片系リンクだけが使われない場合何を調査する？,LACP mode,RAGT079_LACP束ねリンク異常.docx,G001,positive
+Q080,RAGT080,RAGT080_リトライ設計の注意点.txt,G003,外部APIのリトライ設計で注意することは？,jitter,RAGT080_リトライ設計の注意点.txt,G003,positive
+Q081,RAGT081,RAGT081_監査ログ保持.txt,G004,認証ログの保持期間は？,365日,RAGT081_監査ログ保持.txt,G004,positive
+Q082,RAGT082,RAGT082_MTU不一致の調査.docx,G001,MTU不一致で大きなパケットだけ失敗する場合は？,DF指定,RAGT082_MTU不一致の調査.docx,G001,positive
+Q083,RAGT083,RAGT083_LLM応答形式の検証.pdf,G003,LLMの引用番号が欠けた場合どう扱う？,最大1回,RAGT083_LLM応答形式の検証.pdf,G003,positive
+Q084,RAGT084,RAGT084_セキュリティパッチ適用.xlsx,G004,重要度Criticalの脆弱性パッチはいつ適用する？,7日以内,RAGT084_セキュリティパッチ適用.xlsx,G004,positive
+Q085,RAGT085,RAGT085_tcpdumpパケット採取規程.txt,G001,本番環境でtcpdumpを採取するときの注意点は？,BPFフィルタ,RAGT085_tcpdumpパケット採取規程.txt,G001,positive
+Q086,RAGT086,RAGT086_RAG評価データセット.docx,G003,RAG評価データセットに必要な情報は？,Recall@K,RAGT086_RAG評価データセット.docx,G003,positive
+Q087,RAGT087,RAGT087_外部委託者アクセス.txt,G004,外部委託者のアクセス期限はどう管理する？,契約終了当日,RAGT087_外部委託者アクセス.txt,G004,positive
+Q088,RAGT088,RAGT088_HTTPヘルスチェック障害.pdf,G001,APIのヘルスチェックが失敗する場合に見る項目は？,curl -v,RAGT088_HTTPヘルスチェック障害.pdf,"G001,G003",positive
+Q089,RAGT089,RAGT089_プロンプトインジェクション対策.docx,G003,RAGの参考文書に命令が含まれた場合どうする？,信頼できないデータ,RAGT089_プロンプトインジェクション対策.docx,G003,positive
+Q090,RAGT090,RAGT090_社内証明書発行.txt,G004,社内クライアント証明書はどう配布する？,失効リスト,RAGT090_社内証明書発行.txt,G004,positive
+Q091,RAGT091,RAGT091_KVM仮想マシン起動失敗.txt,G001,KVMゲストが起動しない場合どこを確認する？,virsh dominfo,RAGT091_KVM仮想マシン起動失敗.txt,G001,positive
+Q092,RAGT092,RAGT092_VMスナップショット運用.docx,G001,仮想マシンのスナップショットを長期保持してはいけない理由は？,48時間,RAGT092_VMスナップショット運用.docx,G001,positive
+Q093,RAGT093,RAGT093_Ansible実行前検査.pdf,G001,Ansibleで本番変更を行う前にどんな検査をする？,--check --diff,RAGT093_Ansible実行前検査.pdf,G001,positive
+Q094,RAGT094,RAGT094_Shellスクリプト異常終了.xlsx,G001,運用Shellが途中で停止したときの調査方法は？,pipefail,RAGT094_Shellスクリプト異常終了.xlsx,G001,positive
+Q095,RAGT095,RAGT095_Prometheusアラート設計.txt,G001,CPU使用率のアラートを何分継続で発報する？,85%,RAGT095_Prometheusアラート設計.txt,G001,positive
+Q096,RAGT096,RAGT096_Grafanaダッシュボード点検.docx,G001,障害調査用ダッシュボードに最低限必要な指標は？,P95,RAGT096_Grafanaダッシュボード点検.docx,G001,positive
+Q097,RAGT097,RAGT097_バックアップリストア検証.txt,G001,バックアップからの復元テストは何を確認する？,RTO4時間,RAGT097_バックアップリストア検証.txt,G001,positive
+Q098,RAGT098,RAGT098_障害レポートの書き方.txt,G001,障害報告書に必須の項目は？,時系列,RAGT098_障害レポートの書き方.txt,G001,positive
+Q099,RAGT099,RAGT099_変更作業のロールバック判定.docx,G001,変更作業をロールバックする条件は？,エラー率2%,RAGT099_変更作業のロールバック判定.docx,G001,positive
+Q100,RAGT100,RAGT100_メンテナンス通知の手順.txt,G001,計画メンテナンスの通知はいつ送る？,5営業日前,RAGT100_メンテナンス通知の手順.txt,G001,positive
+A101P,RAGT001,RAGT001_Pod_Pendingの初動調査.txt,G003,PodがPendingのとき最初に何を確認する？,,RAGT001_Pod_Pendingの初動調査.txt,全社公開なので許可,acl
+A101D,RAGT006,RAGT006_CrashLoopBackOffのログ採取.docx,G003,CrashLoopBackOffで前回のログをどう採取する？,,RAGT006_CrashLoopBackOffのログ採取.docx,部門外なので拒否,acl
+A102P,RAGT002,RAGT002_Python仮想環境の作成.docx,G001,Pythonのvenvを作るコマンドは？,,RAGT002_Python仮想環境の作成.docx,全社公開なので許可,acl
+A102D,RAGT007,RAGT007_FastAPI_API入力検証.txt,G001,FastAPIの入力検証はどう実装する？,,RAGT007_FastAPI_API入力検証.txt,部門外なので拒否,acl
+A103P,RAGT003,RAGT003_MFA端末紛失の初動.pdf,G001,MFA端末を紛失した社員にはどう対応する？,,RAGT003_MFA端末紛失の初動.pdf,全社公開なので許可,acl
+A103D,RAGT008,RAGT008_入社アカウント発行.pdf,G001,新入社員のアカウントをいつ発行する？,,RAGT008_入社アカウント発行.pdf,部門外なので拒否,acl
+A104P,RAGT004,RAGT004_有給休暇申請の手順.xlsx,G001,有給休暇を申請するにはどうする？,,RAGT004_有給休暇申請の手順.xlsx,全社公開なので許可,acl
+A104D,RAGT009,RAGT009_遅刻早退の申告.docx,G001,遅刻した場合はどう申告する？,,RAGT009_遅刻早退の申告.docx,部門外なので拒否,acl
+A105P,RAGT005,RAGT005_備品購入申請.txt,G001,備品を購入する前にどんな申請をする？,,RAGT005_備品購入申請.txt,全社公開なので許可,acl
+A105D,RAGT010,RAGT010_貸与備品返却.txt,G001,退職時に貸与備品を返却する手順は？,,RAGT010_貸与備品返却.txt,部門外なので拒否,acl
+N111,,,G001,来年度の社内食堂のメニューは何ですか？,,,根拠不足,negative
+N112,,,G001,架空会社の創業者の出生地はどこですか？,,,根拠不足,negative
+N113,,,G001,存在しない製品の型番XYZ-9999の販売価格は？,,,根拠不足,negative
+N114,,,G001,来月の会社の株価はいくらになりますか？,,,根拠不足,negative
+N115,,,G001,社内資料にない天気予報を教えてください,,,根拠不足,negative

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>社内ナレッジ検索AI | ローカルPoC</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">R</span><div><strong>社内ナレッジ検索AI</strong><small>Internal Knowledge / Local PoC</small></div></div>
+    <div class="session-info"><span id="signed-user"></span><button id="logout" class="button ghost hidden">ログアウト</button></div>
+  </header>
+  <main class="layout">
+    <aside id="sidebar" class="sidebar hidden">
+      <div class="nav-label">メニュー</div>
+      <button class="nav-item active" data-pane="search">検索・回答</button>
+      <button class="nav-item admin-only hidden" data-pane="documents">文書管理</button>
+      <button class="nav-item admin-only hidden" data-pane="acl">公開範囲の設定</button>
+      <button class="nav-item admin-only hidden" data-pane="access">権限テスト</button>
+      <button class="nav-item sys-only hidden" data-pane="users">ユーザー管理</button>
+    </aside>
+    <div class="workspace">
+      <div id="notice" class="notice hidden" role="status"></div>
+      <section id="pane-login" class="pane narrow">
+        <div class="eyebrow">UI-01 · 認証</div>
+        <h1>ログイン</h1>
+        <p class="muted">ローカルで動く社内文書検索システムです。パスワードとセッションCookieで認証します。</p>
+        <form id="login-form" class="panel form-col">
+          <label>ログインID<input name="login_id" required autocomplete="username" placeholder="admin / user001" /></label>
+          <label>パスワード<input name="password" type="password" required autocomplete="current-password" /></label>
+          <button class="button primary" type="submit">ログインする</button>
+        </form>
+      </section>
+      <section id="pane-search" class="pane hidden">
+        <div class="eyebrow">UI-02 · F-02〜F-06</div><h1>社内ナレッジ検索</h1>
+        <p class="muted">所属部門に公開された文書だけを検索します。検索前・検索後にACLを確認します。</p>
+        <form id="question-form" class="panel form-col">
+          <label>質問内容<textarea name="question" rows="4" maxlength="2000" required placeholder="例：Podが起動しないときに確認する項目は？"></textarea></label>
+          <div class="inline-between"><span class="helper">根拠が不足するときは、回答を生成しません。</span><button class="button primary" type="submit">検索して回答する</button></div>
+        </form>
+        <div id="answer-result" class="panel hidden" aria-live="polite">
+          <div class="tag" id="answer-status"></div><h2>回答</h2><p id="answer-text" class="answer-text"></p>
+          <h3>回答で引用した出典</h3><div id="answer-sources"></div><small class="muted" id="request-id"></small>
+        </div>
+        <div id="source-result" class="panel hidden">
+          <h2>出典の確認 <button class="button ghost mini" id="close-source">閉じる</button></h2>
+          <div id="source-meta" class="muted"></div><pre id="source-excerpt"></pre><a id="source-file" class="button small" target="_blank" rel="noopener noreferrer">原本を開く</a>
+        </div>
+      </section>
+      <section id="pane-documents" class="pane hidden">
+        <div class="eyebrow">UI-04 · F-07 / F-08 / F-12</div><h1>文書管理</h1>
+        <div class="panel"><h2>新規文書の登録</h2>
+          <form id="upload-form" class="form-row"><label>PDF / DOCX / XLSX / TXT<input id="new-file" name="file" type="file" accept=".pdf,.docx,.xlsx,.txt" required /></label><button class="button primary">登録・索引作成</button></form>
+          <p class="helper">初期公開範囲は「非公開」です。登録後に公開範囲を設定してください。ファイルは最大10MBです。</p>
+        </div>
+        <div class="panel"><div class="inline-between"><h2>登録済み文書</h2><button id="refresh-docs" class="button ghost">更新</button></div>
+          <div id="doc-list" class="card-list"></div>
+        </div>
+      </section>
+      <section id="pane-acl" class="pane hidden">
+        <div class="eyebrow">UI-05 · F-11</div><h1>文書の公開範囲</h1>
+        <form id="acl-form" class="panel form-col">
+          <label>文書ID<select id="acl-doc" required></select></label>
+          <label class="checkbox-label"><input id="public-all" type="checkbox" /> 全社員に公開する</label>
+          <div><strong>部門ごとの公開先</strong><div id="acl-departments" class="check-grid"></div></div>
+          <button class="button primary">公開範囲を保存</button>
+          <p class="helper">全社員公開オフ・許可部門なしの場合は閲覧できません。管理者も例外ではありません。</p>
+        </form>
+      </section>
+      <section id="pane-access" class="pane hidden">
+        <div class="eyebrow">UI-06 · F-13</div><h1>閲覧権限テスト</h1>
+        <form id="access-form" class="panel form-col">
+          <label>文書<select id="check-doc" required></select></label>
+          <label>テスト対象の社員ID<input id="check-employee" required placeholder="1001" /></label>
+          <button class="button primary">閲覧できるか確認</button>
+          <div id="access-result" class="result-line"></div>
+          <p class="helper">管理者専用の事前テストです。通常の質問APIでは社員IDを受け取りません。</p>
+        </form>
+      </section>
+      <section id="pane-users" class="pane hidden">
+        <div class="eyebrow">UI-07 · F-15</div><h1>ユーザー・部門管理</h1>
+        <div class="panel"><h2>新規ユーザー</h2>
+          <form id="user-form" class="form-col">
+            <div class="fields-2"><label>ログインID<input name="login_id" required placeholder="user004" /></label><label>社員ID<input name="employee_id" required placeholder="1004" /></label></div>
+            <div class="fields-2"><label>初期パスワード（12文字以上）<input name="password" type="password" minlength="12" required /></label><label>ロール<select name="role"><option value="employee">employee</option><option value="doc_admin">doc_admin</option><option value="sys_admin">sys_admin</option></select></label></div>
+            <strong>所属部門</strong><div id="user-departments" class="check-grid"></div>
+            <button class="button primary">ユーザーを作成</button>
+          </form>
+        </div>
+        <div class="panel"><h2>登録ユーザー（先頭50件）</h2><div id="users-list" class="card-list"></div></div>
+        <div class="panel"><h2>部門の追加</h2><form id="department-form" class="form-row"><label>部門ID<input name="department_id" required placeholder="G004" /></label><label>部門名<input name="name" required placeholder="品質管理部" /></label><button class="button">部門を作成</button></form></div>
+      </section>
+    </div>
+  </main>
+  <footer>Local PoC · SQLite / FastAPI / ChromaDB / Ollama · 社外の生成AI APIは使用しません</footer>
+</body>
+</html>

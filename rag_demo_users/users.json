@@ -1,0 +1,27 @@
+{
+  "dataset": "rag_demo_users_15_v1",
+  "departments": {
+    "G001": "技術部",
+    "G002": "人事部",
+    "G003": "開発部",
+    "G004": "情報システム部",
+    "G005": "総務部"
+  },
+  "users": [
+    {"login_id":"tech01", "employee_id":"RAGU001", "role":"employee", "department_ids":["G001"], "is_active":true},
+    {"login_id":"tech02", "employee_id":"RAGU002", "role":"employee", "department_ids":["G001"], "is_active":true},
+    {"login_id":"tech03", "employee_id":"RAGU003", "role":"employee", "department_ids":["G001"], "is_active":true},
+    {"login_id":"dev01", "employee_id":"RAGU004", "role":"employee", "department_ids":["G003"], "is_active":true},
+    {"login_id":"dev02", "employee_id":"RAGU005", "role":"employee", "department_ids":["G003"], "is_active":true},
+    {"login_id":"sys01", "employee_id":"RAGU006", "role":"employee", "department_ids":["G004"], "is_active":true},
+    {"login_id":"sys02", "employee_id":"RAGU007", "role":"employee", "department_ids":["G004"], "is_active":true},
+    {"login_id":"hr01", "employee_id":"RAGU008", "role":"employee", "department_ids":["G002"], "is_active":true},
+    {"login_id":"hr02", "employee_id":"RAGU009", "role":"employee", "department_ids":["G002"], "is_active":true},
+    {"login_id":"ga01", "employee_id":"RAGU010", "role":"employee", "department_ids":["G005"], "is_active":true},
+    {"login_id":"ga02", "employee_id":"RAGU011", "role":"employee", "department_ids":["G005"], "is_active":true},
+    {"login_id":"multi01", "employee_id":"RAGU012", "role":"employee", "department_ids":["G001","G003"], "is_active":true},
+    {"login_id":"guest01", "employee_id":"RAGU013", "role":"employee", "department_ids":[], "is_active":true},
+    {"login_id":"disabled01", "employee_id":"RAGU014", "role":"employee", "department_ids":["G001"], "is_active":false},
+    {"login_id":"docadmin01", "employee_id":"RAGU015", "role":"doc_admin", "department_ids":["G001"], "is_active":true}
+  ]
+}

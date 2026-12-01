@@ -1,0 +1,22 @@
+【社内RAG検証用・架空文書】
+文書コード：RAGT021
+題名：Node NotReady一次対応
+部署：技術部
+
+■ 目的と対象
+Node NotReady一次対応について、技術部が作業前の判断材料と検証観点を共有するための手順。想定される問い合わせは「KubernetesのNodeがNotReadyのときの一次対応は？」。実施者は作業環境・対象・日時を特定してから着手する。
+
+■ 確認ステップ1
+kubectl get nodesとkubectl describe nodeでConditionsを確認する。この確認で分かった状態を作業記録の「初期状態」に残し、変更前後で比較できるようにする。
+
+■ 確認ステップ2
+kubelet・container runtime・ディスク圧迫とCNI障害のログを集める。設定変更や操作が必要な場合は、実施した条件と結果を区別して記録する。
+
+■ 完了条件
+ノードを隔離する前に影響Podと冗長系の収容状況を確認する。期待した結果に達しない場合、対象範囲を拡大せず、取得した情報を担当チームへ引き継いで追加調査する。
+
+■ よくある質問
+質問：KubernetesのNodeがNotReadyのときの一次対応は？
+回答の要点：kubectl get nodesとkubectl describe nodeでConditionsを確認する。あわせてkubelet・container runtime・ディスク圧迫とCNI障害のログを集める。完了時にはノードを隔離する前に影響Podと冗長系の収容状況を確認する。
+
+※本資料の組織・運用基準はすべて架空であり、実際の社内規則ではありません。

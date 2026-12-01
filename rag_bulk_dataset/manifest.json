@@ -1,0 +1,1295 @@
+{
+  "dataset": "rag_corpus_100_v1",
+  "company": "架空会社・北斗ソリューションズ",
+  "departments": {
+    "G001": "技術部",
+    "G002": "人事部",
+    "G003": "開発部",
+    "G004": "情報システム部",
+    "G005": "総務部"
+  },
+  "documents": [
+    {
+      "corpus_id": "RAGT001",
+      "filename": "RAGT001_Pod_Pendingの初動調査.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "txt",
+      "access_label": "全社員公開",
+      "title": "Pod Pendingの初動調査"
+    },
+    {
+      "corpus_id": "RAGT002",
+      "filename": "RAGT002_Python仮想環境の作成.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "docx",
+      "access_label": "全社員公開",
+      "title": "Python仮想環境の作成"
+    },
+    {
+      "corpus_id": "RAGT003",
+      "filename": "RAGT003_MFA端末紛失の初動.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "pdf",
+      "access_label": "全社員公開",
+      "title": "MFA端末紛失の初動"
+    },
+    {
+      "corpus_id": "RAGT004",
+      "filename": "RAGT004_有給休暇申請の手順.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "xlsx",
+      "access_label": "全社員公開",
+      "title": "有給休暇申請の手順"
+    },
+    {
+      "corpus_id": "RAGT005",
+      "filename": "RAGT005_備品購入申請.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "txt",
+      "access_label": "全社員公開",
+      "title": "備品購入申請"
+    },
+    {
+      "corpus_id": "RAGT006",
+      "filename": "RAGT006_CrashLoopBackOffのログ採取.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "CrashLoopBackOffのログ採取"
+    },
+    {
+      "corpus_id": "RAGT007",
+      "filename": "RAGT007_FastAPI_API入力検証.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "FastAPI API入力検証"
+    },
+    {
+      "corpus_id": "RAGT008",
+      "filename": "RAGT008_入社アカウント発行.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "入社アカウント発行"
+    },
+    {
+      "corpus_id": "RAGT009",
+      "filename": "RAGT009_遅刻早退の申告.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "遅刻早退の申告"
+    },
+    {
+      "corpus_id": "RAGT010",
+      "filename": "RAGT010_貸与備品返却.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "貸与備品返却"
+    },
+    {
+      "corpus_id": "RAGT011",
+      "filename": "RAGT011_ImagePullBackOffの切り分け.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "ImagePullBackOffの切り分け"
+    },
+    {
+      "corpus_id": "RAGT012",
+      "filename": "RAGT012_API認証エラー401と403.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "API認証エラー401と403"
+    },
+    {
+      "corpus_id": "RAGT013",
+      "filename": "RAGT013_退職者アカウント停止.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "退職者アカウント停止"
+    },
+    {
+      "corpus_id": "RAGT014",
+      "filename": "RAGT014_時間外労働申請.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "時間外労働申請"
+    },
+    {
+      "corpus_id": "RAGT015",
+      "filename": "RAGT015_会議室予約ルール.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "会議室予約ルール"
+    },
+    {
+      "corpus_id": "RAGT016",
+      "filename": "RAGT016_PVC_Pendingの調査.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "PVC Pendingの調査"
+    },
+    {
+      "corpus_id": "RAGT017",
+      "filename": "RAGT017_REST_API冪等性.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "REST API冪等性"
+    },
+    {
+      "corpus_id": "RAGT018",
+      "filename": "RAGT018_最小権限アクセスレビュー.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "最小権限アクセスレビュー"
+    },
+    {
+      "corpus_id": "RAGT019",
+      "filename": "RAGT019_在宅勤務申請.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "在宅勤務申請"
+    },
+    {
+      "corpus_id": "RAGT020",
+      "filename": "RAGT020_施設入館カード再発行.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "施設入館カード再発行"
+    },
+    {
+      "corpus_id": "RAGT021",
+      "filename": "RAGT021_Node_NotReady一次対応.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "Node NotReady一次対応"
+    },
+    {
+      "corpus_id": "RAGT022",
+      "filename": "RAGT022_DBマイグレーション手順.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "DBマイグレーション手順"
+    },
+    {
+      "corpus_id": "RAGT023",
+      "filename": "RAGT023_パスワードリセット運用.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "パスワードリセット運用"
+    },
+    {
+      "corpus_id": "RAGT024",
+      "filename": "RAGT024_入社手続きの提出書類.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "入社手続きの提出書類"
+    },
+    {
+      "corpus_id": "RAGT025",
+      "filename": "RAGT025_社用車予約と点検.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "社用車予約と点検"
+    },
+    {
+      "corpus_id": "RAGT026",
+      "filename": "RAGT026_CoreDNS名前解決障害.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "CoreDNS名前解決障害"
+    },
+    {
+      "corpus_id": "RAGT027",
+      "filename": "RAGT027_SQLite_WALモード.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "SQLite WALモード"
+    },
+    {
+      "corpus_id": "RAGT028",
+      "filename": "RAGT028_端末暗号化の確認.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "端末暗号化の確認"
+    },
+    {
+      "corpus_id": "RAGT029",
+      "filename": "RAGT029_異動申請の流れ.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "異動申請の流れ"
+    },
+    {
+      "corpus_id": "RAGT030",
+      "filename": "RAGT030_経費精算の領収書.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "経費精算の領収書"
+    },
+    {
+      "corpus_id": "RAGT031",
+      "filename": "RAGT031_NetworkPolicy通信遮断の調査.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001",
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部・開発部限定",
+      "title": "NetworkPolicy通信遮断の調査"
+    },
+    {
+      "corpus_id": "RAGT032",
+      "filename": "RAGT032_SQLプレースホルダ利用.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "SQLプレースホルダ利用"
+    },
+    {
+      "corpus_id": "RAGT033",
+      "filename": "RAGT033_VPN接続障害.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "VPN接続障害"
+    },
+    {
+      "corpus_id": "RAGT034",
+      "filename": "RAGT034_人事評価面談.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "人事評価面談"
+    },
+    {
+      "corpus_id": "RAGT035",
+      "filename": "RAGT035_請求書支払いフロー.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "請求書支払いフロー"
+    },
+    {
+      "corpus_id": "RAGT036",
+      "filename": "RAGT036_Ingress_502エラーの切り分け.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "Ingress 502エラーの切り分け"
+    },
+    {
+      "corpus_id": "RAGT037",
+      "filename": "RAGT037_Gitブランチ運用.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "Gitブランチ運用"
+    },
+    {
+      "corpus_id": "RAGT038",
+      "filename": "RAGT038_Wi-Fi認証障害.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "Wi-Fi認証障害"
+    },
+    {
+      "corpus_id": "RAGT039",
+      "filename": "RAGT039_研修費用申請.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "研修費用申請"
+    },
+    {
+      "corpus_id": "RAGT040",
+      "filename": "RAGT040_契約書保管ルール.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "契約書保管ルール"
+    },
+    {
+      "corpus_id": "RAGT041",
+      "filename": "RAGT041_Linuxディスク容量逼迫.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "Linuxディスク容量逼迫"
+    },
+    {
+      "corpus_id": "RAGT042",
+      "filename": "RAGT042_コードレビューの観点.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "コードレビューの観点"
+    },
+    {
+      "corpus_id": "RAGT043",
+      "filename": "RAGT043_端末紛失インシデント.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "端末紛失インシデント"
+    },
+    {
+      "corpus_id": "RAGT044",
+      "filename": "RAGT044_育児介護休業相談窓口.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "育児介護休業相談窓口"
+    },
+    {
+      "corpus_id": "RAGT045",
+      "filename": "RAGT045_防災備蓄品点検.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "防災備蓄品点検"
+    },
+    {
+      "corpus_id": "RAGT046",
+      "filename": "RAGT046_Linuxメモリ逼迫の調査.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "Linuxメモリ逼迫の調査"
+    },
+    {
+      "corpus_id": "RAGT047",
+      "filename": "RAGT047_pytestフィクスチャ.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "pytestフィクスチャ"
+    },
+    {
+      "corpus_id": "RAGT048",
+      "filename": "RAGT048_EDR高リスク検知.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "EDR高リスク検知"
+    },
+    {
+      "corpus_id": "RAGT049",
+      "filename": "RAGT049_健康診断の受診管理.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "健康診断の受診管理"
+    },
+    {
+      "corpus_id": "RAGT050",
+      "filename": "RAGT050_避難訓練の実施.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "避難訓練の実施"
+    },
+    {
+      "corpus_id": "RAGT051",
+      "filename": "RAGT051_systemdサービス再起動基準.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "txt",
+      "access_label": "全社員公開",
+      "title": "systemdサービス再起動基準"
+    },
+    {
+      "corpus_id": "RAGT052",
+      "filename": "RAGT052_API統合テスト.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "docx",
+      "access_label": "全社員公開",
+      "title": "API統合テスト"
+    },
+    {
+      "corpus_id": "RAGT053",
+      "filename": "RAGT053_メール誤送信対応.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "pdf",
+      "access_label": "全社員公開",
+      "title": "メール誤送信対応"
+    },
+    {
+      "corpus_id": "RAGT054",
+      "filename": "RAGT054_出張申請の承認.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "xlsx",
+      "access_label": "全社員公開",
+      "title": "出張申請の承認"
+    },
+    {
+      "corpus_id": "RAGT055",
+      "filename": "RAGT055_空調故障の申請.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [],
+      "public_all": true,
+      "format": "txt",
+      "access_label": "全社員公開",
+      "title": "空調故障の申請"
+    },
+    {
+      "corpus_id": "RAGT056",
+      "filename": "RAGT056_NTP時刻ずれ対策.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "NTP時刻ずれ対策"
+    },
+    {
+      "corpus_id": "RAGT057",
+      "filename": "RAGT057_Python例外処理方針.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "Python例外処理方針"
+    },
+    {
+      "corpus_id": "RAGT058",
+      "filename": "RAGT058_SaaSアカウント棚卸し.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "SaaSアカウント棚卸し"
+    },
+    {
+      "corpus_id": "RAGT059",
+      "filename": "RAGT059_採用面接評価の取扱.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "採用面接評価の取扱"
+    },
+    {
+      "corpus_id": "RAGT060",
+      "filename": "RAGT060_郵便物と宅配受領.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "郵便物と宅配受領"
+    },
+    {
+      "corpus_id": "RAGT061",
+      "filename": "RAGT061_TLS証明書期限監視.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "TLS証明書期限監視"
+    },
+    {
+      "corpus_id": "RAGT062",
+      "filename": "RAGT062_JSONログ設計.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "JSONログ設計"
+    },
+    {
+      "corpus_id": "RAGT063",
+      "filename": "RAGT063_機密情報分類.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "機密情報分類"
+    },
+    {
+      "corpus_id": "RAGT064",
+      "filename": "RAGT064_勤務証明書発行.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "勤務証明書発行"
+    },
+    {
+      "corpus_id": "RAGT065",
+      "filename": "RAGT065_名刺発注手順.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "名刺発注手順"
+    },
+    {
+      "corpus_id": "RAGT066",
+      "filename": "RAGT066_BGPピアDownの一次調査.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "BGPピアDownの一次調査"
+    },
+    {
+      "corpus_id": "RAGT067",
+      "filename": "RAGT067_Dockerイメージの最小化.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "Dockerイメージの最小化"
+    },
+    {
+      "corpus_id": "RAGT068",
+      "filename": "RAGT068_バックアップ暗号化.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "バックアップ暗号化"
+    },
+    {
+      "corpus_id": "RAGT069",
+      "filename": "RAGT069_給与明細閲覧.docx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "人事部限定",
+      "title": "給与明細閲覧"
+    },
+    {
+      "corpus_id": "RAGT070",
+      "filename": "RAGT070_社内イベント会場予約.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "社内イベント会場予約"
+    },
+    {
+      "corpus_id": "RAGT071",
+      "filename": "RAGT071_OSPF隣接Downの原因調査.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "OSPF隣接Downの原因調査"
+    },
+    {
+      "corpus_id": "RAGT072",
+      "filename": "RAGT072_Docker_Compose開発環境.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "Docker Compose開発環境"
+    },
+    {
+      "corpus_id": "RAGT073",
+      "filename": "RAGT073_DNSレコード変更.pdf",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "情報システム部限定",
+      "title": "DNSレコード変更"
+    },
+    {
+      "corpus_id": "RAGT074",
+      "filename": "RAGT074_勤怠締めと修正期限.xlsx",
+      "department_id": "G002",
+      "department_name": "人事部",
+      "department_ids": [
+        "G002"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "人事部限定",
+      "title": "勤怠締めと修正期限"
+    },
+    {
+      "corpus_id": "RAGT075",
+      "filename": "RAGT075_来客受付・入館管理.txt",
+      "department_id": "G005",
+      "department_name": "総務部",
+      "department_ids": [
+        "G005"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "総務部限定",
+      "title": "来客受付・入館管理"
+    },
+    {
+      "corpus_id": "RAGT076",
+      "filename": "RAGT076_VLAN設定変更手順.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "VLAN設定変更手順"
+    },
+    {
+      "corpus_id": "RAGT077",
+      "filename": "RAGT077_OpenAPI仕様書管理.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "OpenAPI仕様書管理"
+    },
+    {
+      "corpus_id": "RAGT078",
+      "filename": "RAGT078_プロキシ障害切り分け.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "プロキシ障害切り分け"
+    },
+    {
+      "corpus_id": "RAGT079",
+      "filename": "RAGT079_LACP束ねリンク異常.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "LACP束ねリンク異常"
+    },
+    {
+      "corpus_id": "RAGT080",
+      "filename": "RAGT080_リトライ設計の注意点.txt",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "開発部限定",
+      "title": "リトライ設計の注意点"
+    },
+    {
+      "corpus_id": "RAGT081",
+      "filename": "RAGT081_監査ログ保持.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "監査ログ保持"
+    },
+    {
+      "corpus_id": "RAGT082",
+      "filename": "RAGT082_MTU不一致の調査.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "MTU不一致の調査"
+    },
+    {
+      "corpus_id": "RAGT083",
+      "filename": "RAGT083_LLM応答形式の検証.pdf",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "開発部限定",
+      "title": "LLM応答形式の検証"
+    },
+    {
+      "corpus_id": "RAGT084",
+      "filename": "RAGT084_セキュリティパッチ適用.xlsx",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "情報システム部限定",
+      "title": "セキュリティパッチ適用"
+    },
+    {
+      "corpus_id": "RAGT085",
+      "filename": "RAGT085_tcpdumpパケット採取規程.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "tcpdumpパケット採取規程"
+    },
+    {
+      "corpus_id": "RAGT086",
+      "filename": "RAGT086_RAG評価データセット.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "RAG評価データセット"
+    },
+    {
+      "corpus_id": "RAGT087",
+      "filename": "RAGT087_外部委託者アクセス.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "外部委託者アクセス"
+    },
+    {
+      "corpus_id": "RAGT088",
+      "filename": "RAGT088_HTTPヘルスチェック障害.pdf",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001",
+        "G003"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "技術部・開発部限定",
+      "title": "HTTPヘルスチェック障害"
+    },
+    {
+      "corpus_id": "RAGT089",
+      "filename": "RAGT089_プロンプトインジェクション対策.docx",
+      "department_id": "G003",
+      "department_name": "開発部",
+      "department_ids": [
+        "G003"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "開発部限定",
+      "title": "プロンプトインジェクション対策"
+    },
+    {
+      "corpus_id": "RAGT090",
+      "filename": "RAGT090_社内証明書発行.txt",
+      "department_id": "G004",
+      "department_name": "情報システム部",
+      "department_ids": [
+        "G004"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "情報システム部限定",
+      "title": "社内証明書発行"
+    },
+    {
+      "corpus_id": "RAGT091",
+      "filename": "RAGT091_KVM仮想マシン起動失敗.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "KVM仮想マシン起動失敗"
+    },
+    {
+      "corpus_id": "RAGT092",
+      "filename": "RAGT092_VMスナップショット運用.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "VMスナップショット運用"
+    },
+    {
+      "corpus_id": "RAGT093",
+      "filename": "RAGT093_Ansible実行前検査.pdf",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "pdf",
+      "access_label": "技術部限定",
+      "title": "Ansible実行前検査"
+    },
+    {
+      "corpus_id": "RAGT094",
+      "filename": "RAGT094_Shellスクリプト異常終了.xlsx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "xlsx",
+      "access_label": "技術部限定",
+      "title": "Shellスクリプト異常終了"
+    },
+    {
+      "corpus_id": "RAGT095",
+      "filename": "RAGT095_Prometheusアラート設計.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "Prometheusアラート設計"
+    },
+    {
+      "corpus_id": "RAGT096",
+      "filename": "RAGT096_Grafanaダッシュボード点検.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "Grafanaダッシュボード点検"
+    },
+    {
+      "corpus_id": "RAGT097",
+      "filename": "RAGT097_バックアップリストア検証.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "バックアップリストア検証"
+    },
+    {
+      "corpus_id": "RAGT098",
+      "filename": "RAGT098_障害レポートの書き方.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "障害レポートの書き方"
+    },
+    {
+      "corpus_id": "RAGT099",
+      "filename": "RAGT099_変更作業のロールバック判定.docx",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "docx",
+      "access_label": "技術部限定",
+      "title": "変更作業のロールバック判定"
+    },
+    {
+      "corpus_id": "RAGT100",
+      "filename": "RAGT100_メンテナンス通知の手順.txt",
+      "department_id": "G001",
+      "department_name": "技術部",
+      "department_ids": [
+        "G001"
+      ],
+      "public_all": false,
+      "format": "txt",
+      "access_label": "技術部限定",
+      "title": "メンテナンス通知の手順"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+【Kubernetes Pod障害対応手順】
+この文書はテスト用の架空資料です。
+PodがPendingの場合は kubectl get pod -n <namespace> -o wide で状態を確認します。
+次に kubectl describe pod <pod-name> -n <namespace> を実行し、Eventsに表示されるスケジューリング失敗、イメージ取得失敗、ボリューム問題を確認します。
+CrashLoopBackOffの場合は kubectl logs <pod-name> -n <namespace> --previous で前回起動時のログを確認します。
+ImagePullBackOffの場合はイメージ名・タグ・レジストリの認証設定を確認します。
